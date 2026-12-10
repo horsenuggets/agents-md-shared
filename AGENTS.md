@@ -275,9 +275,11 @@ state. This applies after any workflow that ends with merged changes.
    everything from `release`.
 6. Create a PR from `pre-release` to `release`.
 7. Set the PR title to exactly `Release X.Y.Z`, matching the `VERSION` file.
-8. Write the PR description as one or two concise plain paragraphs explaining what changed
-   and why, with the relevant version and changelog details in prose. Do not use headings,
-   including "Summary", "Changelog", or "Test plan", or checklist boilerplate.
+8. Keep the PR description to about two short sentences in one plain paragraph, explaining
+   what changed and why and naming the release version without repeating the full
+   changelog. Use backticks for commands, paths, identifiers, and literal values. Do not
+   use headings, including "Summary", "Changelog", or "Test plan", or checklist
+   boilerplate.
 9. Make sure the PR passes all checks, including...
    - All standard checks (format, test, static analysis).
    - Version validation (proper semver bump).
